@@ -1,0 +1,21 @@
+{
+  "name": "abi-app",
+  "version": "0.12.1",
+  "private": true,
+  "type": "module",
+  "description": "Abi-App der Stufe – Grundgerüst (Konten, Stufen, Rollen) und später Finanzen & Abizeitung",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning server/start.js",
+    "test": "node --no-warnings=ExperimentalWarning werkzeuge/test.js",
+    "rechtliches": "node werkzeuge/rechtliches-pruefen.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jsdom": "^30.0.1"
+  }
+}
